@@ -94,4 +94,4 @@ Project ini menjadi latihan untuk memahami pengelolaan objek, struktur program J
 
 [Google Docs – Dokumentasi TP10](https://docs.google.com/document/d/1Ae24Qe-mdm-QX66V7TuVpmcLjVM-nJauDNHYF5Ktllc/edit?usp=sharing)
 
-https://docs.google.com/document/d/1Ae24Qe-mdm-QX66V7TuVpmcLjVM-nJauDNHYF5Ktllc/edit?usp=sharing
+
