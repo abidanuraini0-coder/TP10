@@ -1,8 +1,4 @@
 
-
-<img width="1430" height="782" alt="image" src="https://github.com/user-attachments/assets/68bc8ea0-8878-44fb-98b7-03c0de56b72a" />
-<img width="1292" height="932" alt="Screenshot 2026-11-03 144016" src="https://github.com/user-attachments/assets/170b8205-e907-423f-98f8-a295fbf50cb7" />
-
  # Character Manager
 
 ## Deskripsi Project
